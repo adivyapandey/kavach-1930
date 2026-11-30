@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavach 1930 — Hybrid On-Device &amp; Cloud Cyber Defense</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Gujarati:wght@400;500;600&family=Noto+Sans+Gurmukhi:wght@400;500;600&family=Noto+Sans+Kannada:wght@400;500;600&family=Noto+Sans+Malayalam:wght@400;500;600&family=Noto+Sans+Ol+Chiki:wght@400;500&family=Noto+Sans+Oriya:wght@400;500&family=Noto+Sans+Tamil:wght@400;500;600&family=Noto+Sans+Telugu:wght@400;500;600&family=Noto+Serif+Bengali:wght@500;600&family=Noto+Serif+Devanagari:wght@500;600&family=Noto+Serif+Gujarati:wght@500;600&family=Noto+Serif+Gurmukhi:wght@500;600&family=Noto+Serif+Kannada:wght@500;600&family=Noto+Serif+Malayalam:wght@500;600&family=Noto+Serif+Oriya:wght@500;600&family=Noto+Serif+Tamil:wght@500;600&family=Noto+Serif+Telugu:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Hidden Google Translate Engine Container (Controlled silently by #langSelect) -->
+  <div id="google_translate_element" class="hidden" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navigation -->
+  <header class="top-nav">
+    <div class="nav-pill nav-left">
+      <a href="#scanner" data-en="Scan Threat" data-hi="स्कैन करें">Scan Threat</a>
+      <a href="#awareness" data-en="Awareness" data-hi="सचेत रहें">Awareness</a>
+      <a href="#workflow" data-en="Hybrid Stack" data-hi="हाइब्रिड आर्किटेक्चर">Hybrid Stack</a>
+    </div>
+
+    <div class="nav-pill nav-center notranslate" translate="no">
+      <span class="brand-dots" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </span>
+      <span class="brand-name">Kavach 1930</span>
+      <span id="hybridEngineBadge" class="aws-badge" title="Firebase AI Logic Hybrid Inference">HYBRID AI</span>
+    </div>
+
+    <div class="nav-pill nav-right">
+      <select id="langSelect" class="lang-select notranslate" translate="no" aria-label="Select Language or Regional Dialect" title="33+ Indian Languages &amp; Dialects">
+        <optgroup label="Primary">
+          <option value="en" data-gt="en" data-name="English" selected>English</option>
+          <option value="hi" data-gt="hi" data-name="Hindi">हिंदी (Hindi)</option>
+        </optgroup>
+        <optgroup label="22 Scheduled Indian Languages">
+          <option value="bn" data-gt="bn" data-name="Bengali">বাংলা (Bengali)</option>
+          <option value="mr" data-gt="mr" data-name="Marathi">मराठी (Marathi)</option>
+          <option value="te" data-gt="te" data-name="Telugu">తెలుగు (Telugu)</option>
+          <option value="ta" data-gt="ta" data-name="Tamil">தமிழ் (Tamil)</option>
+          <option value="gu" data-gt="gu" data-name="Gujarati">ગુજરાતી (Gujarati)</option>
+          <option value="ur" data-gt="ur" data-name="Urdu">اردو (Urdu)</option>
+          <option value="kn" data-gt="kn" data-name="Kannada">ಕನ್ನಡ (Kannada)</option>
+          <option value="or" data-gt="or" data-name="Odia">ଓଡ଼ିଆ (Odia)</option>
+          <option value="ml" data-gt="ml" data-name="Malayalam">മലയാളം (Malayalam)</option>
+          <option value="pa" data-gt="pa" data-name="Punjabi">ਪੰਜਾਬੀ (Punjabi)</option>
+          <option value="as" data-gt="as" data-name="Assamese">অসমীয়া (Assamese)</option>
+          <option value="mai" data-gt="mai" data-name="Maithili">मैथिली (Maithili)</option>
+          <option value="sat" data-gt="hi" data-name="Santali">ᱥᱟᱱᱛᱟᱲᱤ (Santali)</option>
+          <option value="ks" data-gt="ur" data-name="Kashmiri">कॉशुर / کٲشُر (Kashmiri)</option>
+          <option value="ne" data-gt="ne" data-name="Nepali">नेपाली (Nepali)</option>
+          <option value="kok" data-gt="gom" data-name="Konkani">कोंकणी (Konkani)</option>
+          <option value="sd" data-gt="sd" data-name="Sindhi">सिंधी / سنڌي (Sindhi)</option>
+          <option value="doi" data-gt="doi" data-name="Dogri">डोगरी (Dogri)</option>
+          <option value="mni" data-gt="mni-Mtei" data-name="Manipuri">মৈতৈলোন্ (Manipuri)</option>
+          <option value="brx" data-gt="hi" data-name="Bodo">बड़ो (Bodo)</option>
+          <option value="sa" data-gt="sa" data-name="Sanskrit">संस्कृतम् (Sanskrit)</option>
+        </optgroup>
+        <optgroup label="Regional Dialects &amp; Lokbhasha">
+          <option value="bho" data-gt="bho" data-name="Bhojpuri">भोजपुरी (Bhojpuri)</option>
+          <option value="awa" data-gt="hi" data-name="Awadhi">अवधी (Awadhi)</option>
+          <option value="bra" data-gt="hi" data-name="Braj Bhasha">ब्रजभाषा (Braj Bhasha)</option>
+          <option value="kfy" data-gt="hi" data-name="Kumaoni">कुमाऊँनी (Kumaoni)</option>
+          <option value="gbm" data-gt="hi" data-name="Garhwali">गढ़वाली (Garhwali)</option>
+          <option value="kha" data-gt="hi" data-name="Khari Boli">खड़ी बोली (Khari Boli)</option>
+          <option value="noe" data-gt="hi" data-name="Nimadi">निमाड़ी (Nimadi)</option>
+          <option value="raj" data-gt="hi" data-name="Rajasthani">राजस्थानी (Rajasthani)</option>
+          <option value="hne" data-gt="hi" data-name="Chhattisgarhi">छत्तीसगढ़ी (Chhattisgarhi)</option>
+          <option value="bgc" data-gt="hi" data-name="Haryanvi">हरियाणवी (Haryanvi)</option>
+        </optgroup>
+      </select>
+      <a href="tel:1930" class="btn-dark-pill" data-en="Call 1930" data-hi="1930 कॉल करें">Call 1930</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Live Scanner Section -->
+    <section id="scanner" class="hero-section container">
+      <div class="hero-left">
+        <p class="eyebrow">01 &nbsp;·&nbsp; <span data-en="HYBRID ON-DEVICE &amp; CLOUD CYBER DEFENSE · 33+ LANGUAGES" data-hi="ऑन-डिवाइस और क्लाउड हाइब्रिड साइबर सुरक्षा · 33+ भाषाएँ और बोलियाँ">HYBRID ON-DEVICE &amp; CLOUD CYBER DEFENSE · 33+ LANGUAGES</span></p>
+        <h1 class="hero-title" data-en="Cyber safety that thinks ahead." data-hi="साइबर ठगी से पहले, एक पल की जांच।">Cyber safety that thinks ahead.</h1>
+        <p class="hero-subtitle" data-en="Analyze suspicious SMS, WhatsApp forwards, phishing URLs, or payment screenshots in seconds—powered by Firebase AI Logic, On-Device Gemini Nano, and Cloud Gemini." data-hi="संदिग्ध SMS, WhatsApp फॉरवर्ड, फ़र्ज़ी लिंक या पेमेंट स्क्रीनशॉट को सेकंडों में जांचें—Firebase AI Logic, ऑन-डिवाइस Gemini Nano और Cloud Gemini द्वारा संचालित।">
+          Analyze suspicious SMS, WhatsApp forwards, phishing URLs, or payment screenshots in seconds—powered by Firebase AI Logic, On-Device Gemini Nano, and Cloud Gemini.
+        </p>
+
+        <!-- Primary Interactive Scanner Box with Corner Brackets -->
+        <div class="bracket-box scanner-card">
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+
+          <div class="scanner-tabs">
+            <button class="tab-btn active" data-tab="text" data-en="Message / URL" data-hi="मैसेज / लिंक जांचें">Message / URL</button>
+            <button class="tab-btn" data-tab="image" data-en="Screenshot Vision OCR" data-hi="स्क्रीनशॉट अपलोड">Screenshot Vision OCR</button>
+            <button class="tab-btn" data-tab="sample" data-en="Try Scam Sample" data-hi="सैंपल टेस्ट करें">Try Scam Sample</button>
+          </div>
+
+          <div id="tab-text" class="tab-panel active">
+            <textarea id="threatInput" rows="3" placeholder="Paste any suspicious SMS, bank KYC link, or UPI payment request here..."></textarea>
+          </div>
+
+          <div id="tab-image" class="tab-panel">
+            <label class="upload-zone" for="screenshotInput">
+              <input type="file" id="screenshotInput" accept="image/png,image/jpeg,image/webp" hidden />
+              <span class="mono-tag notranslate" translate="no">GEMINI MULTIMODAL VISION OCR</span>
+              <p id="fileNameLabel" data-en="Click to select a suspicious WhatsApp or UPI screenshot (PNG, JPG, WEBP)" data-hi="संदिग्ध WhatsApp या UPI स्क्रीनशॉट चुनने के लिए क्लिक करें (PNG, JPG, WEBP)">Click to select a suspicious WhatsApp or UPI screenshot (PNG, JPG, WEBP)</p>
+              <img id="screenshotPreview" class="screenshot-thumb hidden" alt="Selected screenshot preview" />
+            </label>
+          </div>
+
+          <div class="scanner-actions">
+            <button id="analyzeBtn" class="btn-primary-dark" type="button" data-en="Analyze with Hybrid AI" data-hi="अभी जांचें (Hybrid AI Scan)">Analyze with Hybrid AI</button>
+            <button id="voiceBtn" class="btn-bracket" type="button">
+              <span class="corner tl"></span><span class="corner tr"></span>
+              <span class="corner bl"></span><span class="corner br"></span>
+              <span id="voiceBtnLabel" data-en="Voice Input" data-hi="बोलकर लिखें">Voice Input</span>
+            </button>
+            <button id="clearScanBtn" class="btn-bracket hidden" type="button">
+              <span class="corner tl"></span><span class="corner tr"></span>
+              <span class="corner bl"></span><span class="corner br"></span>
+              <span data-en="Clear" data-hi="साफ़ करें">Clear</span>
+            </button>
+          </div>
+
+          <!-- Live Scan Verdict Output -->
+          <div id="scanResult" class="result-panel hidden">
+            <div class="result-header">
+              <span id="riskBadge" class="risk-pill notranslate" translate="no">HIGH RISK</span>
+              <span id="inferenceMeta" class="mono-meta notranslate" translate="no">Firebase AI Logic · Gemini Nano / Cloud</span>
+            </div>
+            <h3 id="resultHeadline" class="notranslate" translate="no"></h3>
+            <p id="resultExplanation" class="notranslate" translate="no"></p>
+            <ul id="resultReasons" class="reason-list notranslate" translate="no"></ul>
+            <div id="actionStepsWrap" class="action-steps-wrap hidden">
+              <span class="mono-tag" data-en="RECOMMENDED CITIZEN ACTION" data-hi="नागरिक के लिए आवश्यक कदम">RECOMMENDED CITIZEN ACTION</span>
+              <ul id="resultActions" class="reason-list notranslate" translate="no"></ul>
+            </div>
+
+            <div class="emergency-bar">
+              <a href="tel:1930" class="btn-primary-dark" data-en="Dial 1930 Helpline" data-hi="1930 पर तुरंत कॉल करें">Dial 1930 Helpline</a>
+              <a href="https://cybercrime.gov.in" target="_blank" rel="noopener" class="btn-outline" data-en="Report on cybercrime.gov.in ↗" data-hi="cybercrime.gov.in पर रिपोर्ट करें ↗">Report on cybercrime.gov.in ↗</a>
+              <button id="copyEvidenceBtn" class="btn-outline" type="button" data-en="Copy 1930 Evidence Draft" data-hi="1930 शिकायत ड्राफ्ट कॉपी करें">Copy 1930 Evidence Draft</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side: Node Constellation Visualization -->
+      <div class="hero-right">
+        <canvas id="threatCanvas" width="480" height="440" aria-label="Live Hybrid AI Threat Telemetry Network"></canvas>
+        <div class="canvas-caption">
+          <span id="telemetryRegionTag" class="mono-tag notranslate" translate="no">LIVE TELEMETRY · ON-DEVICE NANO + CLOUD GEMINI</span>
+          <p data-en="Real-time local and cloud threat correlation across reported phishing domains and UPI handles." data-hi="रिपोर्ट किए गए फ़िशिंग डोमेन और संदिग्ध नंबरों का लाइव ऑन-डिवाइस व क्लाउड विश्लेषण।">Real-time local and cloud threat correlation across reported phishing domains and UPI handles.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Awareness Video & Official Quote Section -->
+    <section id="awareness" class="quote-section container">
+      <div class="video-card">
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/XozFbjJD-Z8?rel=0"
+            title="Stop Think Take Action | Amitabh Bachchan | CyberDost I4C"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+          <span class="video-duration notranslate" translate="no">0:58 · I4C</span>
+        </div>
+        <p class="mono-tag notranslate" translate="no" style="margin-top: 10px;">
+          Courtesy — CyberDost I4C Official YouTube Channel (@cyberdosti4c)
+        </p>
+      </div>
+
+      <div class="quote-content">
+        <blockquote class="editorial-quote" data-en="“No government agency, police officer, or CBI official ever conducts an interrogation or ‘Digital Arrest’ over a video call. Stay calm, disconnect immediately, and dial 1930.”" data-hi="“कोई भी सरकारी एजेंसी, पुलिस या CBI अधिकारी वीडियो कॉल पर पूछताछ या ‘डिजिटल अरेस्ट’ नहीं करता। घबराएं नहीं, तुरंत कॉल काटें और 1930 पर सूचना दें।”">
+          “No government agency, police officer, or CBI official ever conducts an interrogation or ‘Digital Arrest’ over a video call. Stay calm, disconnect immediately, and dial 1930.”
+        </blockquote>
+        <div class="quote-author">
+          <div>
+            <strong>Indian Cyber Crime Coordination Centre (I4C)</strong>
+            <span data-en="Ministry of Home Affairs · National Helpline 1930" data-hi="गृह मंत्रालय, भारत सरकार · राष्ट्रीय हेल्पलाइन 1930">Ministry of Home Affairs · National Helpline 1930</span>
+          </div>
+          <span class="org-mark notranslate" translate="no">CyberDost</span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- Cyber Crime Trend Graph + Drop-Cap Narrative -->
+    <section class="graph-section container">
+      <div class="graph-box">
+        <svg viewBox="0 0 500 320" class="trend-svg" role="img" aria-label="Cyber Fraud Growth vs Citizen Awareness Graph">
+          <line x1="55" y1="30" x2="55" y2="275" stroke="#9E9D94" stroke-dasharray="3,3" />
+          <line x1="55" y1="275" x2="475" y2="275" stroke="#9E9D94" stroke-dasharray="3,3" />
+          <text x="20" y="160" transform="rotate(-90 20,160)" class="svg-axis">INCIDENTS &amp; COMPLEXITY</text>
+          <text x="60" y="298" class="svg-axis">2021 — 2026 (INDIA)</text>
+
+          <path d="M 65 262 Q 250 245, 455 55" fill="none" stroke="#C84B31" stroke-width="2.5" />
+          <circle cx="455" cy="55" r="4.5" fill="#C84B31" />
+          <rect x="275" y="24" width="188" height="32" fill="#EAE9E2" />
+          <text x="369" y="38" text-anchor="middle" class="svg-label-red">SOPHISTICATION OF</text>
+          <text x="369" y="50" text-anchor="middle" class="svg-label-red">ONLINE FINANCIAL FRAUD</text>
+
+          <path d="M 65 264 Q 260 256, 455 236" fill="none" stroke="#5B6E3A" stroke-width="2.2" />
+          <circle cx="455" cy="236" r="4.5" fill="#5B6E3A" />
+          <rect x="285" y="244" width="175" height="28" fill="#EAE9E2" />
+          <text x="372" y="256" text-anchor="middle" class="svg-label-green">MANUAL VERIFICATION</text>
+          <text x="372" y="267" text-anchor="middle" class="svg-label-green">CAPACITY OF CITIZENS</text>
+
+          <line x1="455" y1="64" x2="455" y2="226" stroke="#1C1C1A" stroke-width="1.3" />
+          <polygon points="455,62 451,70 459,70" fill="#1C1C1A" />
+          <polygon points="455,228 451,220 459,220" fill="#1C1C1A" />
+          <rect x="305" y="132" width="142" height="22" fill="#1C1C1A" />
+          <text x="376" y="146" text-anchor="middle" class="svg-badge-text">PROTECTION GAP</text>
+        </svg>
+      </div>
+
+      <div class="narrative-box">
+        <p class="dropcap-para">
+          <span class="dropcap" aria-hidden="true"><span id="dropcapChar" class="notranslate" translate="no">O</span><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span></span>
+          <span id="dropcapBody"
+            data-full-en="Online fraud in India is outpacing human vigilance. Scammers disguise fake APK files, cloned bank portals, and urgent KYC warnings inside everyday messages. Families and senior citizens rarely have the technical tools to verify domain age or hidden redirects before clicking."
+            data-full-hi="आज भारत में ऑनलाइन ठगी की रफ़्तार आम नागरिक की सतर्कता से कहीं आगे निकल चुकी है। ठग रोज़मर्रा के मैसेज में फ़र्ज़ी APK फ़ाइलें, नकली बैंक लिंक और अर्जेंट KYC की चेतावनी छिपाकर भेजते हैं। लिंक पर क्लिक करने से पहले उसकी असली उम्र या धोखाधड़ी की पहचान करना आम लोगों के लिए मुश्किल होता है।">nline fraud in India is outpacing human vigilance. Scammers disguise fake APK files, cloned bank portals, and urgent KYC warnings inside everyday messages. Families and senior citizens rarely have the technical tools to verify domain age or hidden redirects before clicking.</span>
+        </p>
+        <p data-en="Kavach 1930 bridges this protection gap using Google Hybrid AI—running instant, offline-capable checks on Chrome Gemini Nano while seamlessly escalating multimodal screenshots and 33+ Indian dialects to Cloud Gemini." data-hi="Kavach 1930 इसी सुरक्षा अंतर को Google Hybrid AI से भरता है—यह Chrome Gemini Nano पर तुरंत और बिना इंटरनेट भी जांच करता है, तथा स्क्रीनशॉट और 33+ भारतीय बोलियों के लिए Cloud Gemini का उपयोग करता है।">
+          Kavach 1930 bridges this protection gap using Google Hybrid AI—running instant, offline-capable checks on Chrome Gemini Nano while seamlessly escalating multimodal screenshots and 33+ Indian dialects to Cloud Gemini.
+        </p>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- How It Works + Google Hybrid AI Architecture Stack -->
+    <section id="workflow" class="vision-section container">
+      <div class="dark-vision-card">
+        <span class="mono-tag light">THE HYBRID ARCHITECTURE</span>
+        <h2 data-en="Verification should happen before you click." data-hi="जांच क्लिक करने से पहले होनी चाहिए।">Verification should happen before you click.</h2>
+        <p data-en="Citizens shouldn't need cybersecurity training or high-speed internet to stay safe. Kavach 1930 runs privacy-first inference locally via Chrome Built-in Gemini Nano and falls back to Cloud Gemini via Firebase AI Logic." data-hi="सुरक्षित रहने के लिए हर नागरिक को साइबर एक्सपर्ट बनने या हर वक्त तेज़ इंटरनेट की ज़रूरत नहीं है। Kavach 1930 गोपनीयता-प्रथम जांच स्थानीय रूप से Gemini Nano पर करता है और आवश्यकता पड़ने पर Firebase AI Logic के माध्यम से Cloud Gemini का उपयोग करता है।">
+          Citizens shouldn't need cybersecurity training or high-speed internet to stay safe. Kavach 1930 runs privacy-first inference locally via Chrome Built-in Gemini Nano and falls back to Cloud Gemini via Firebase AI Logic.
+        </p>
+      </div>
+
+      <div class="stack-diagram">
+        <div class="bracket-box stack-step">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <strong>Step 1 · Citizen Input (Firebase Hosting Web App)</strong>
+          <p data-en="Paste an SMS, URL, speak via voice input, or upload a payment screenshot on our lightweight web interface." data-hi="संदिग्ध SMS, लिंक पेस्ट करें, बोलकर लिखें या पेमेंट स्क्रीनशॉट अपलोड करें।">Paste an SMS, URL, speak via voice input, or upload a payment screenshot on our lightweight web interface.</p>
+        </div>
+
+        <div class="stack-row-split">
+          <div class="bracket-box stack-step">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <strong>Step 2 · Firebase AI Logic (On-Device Nano + Cloud Gemini)</strong>
+            <p data-en="Runs zero-latency local inference on Chrome Gemini Nano (even offline) and escalates multimodal vision OCR to Cloud Gemini." data-hi="Chrome Gemini Nano पर ज़ीरो-लेटेंसी लोकल जांच (ऑफ़लाइन भी) और स्क्रीनशॉट के लिए Cloud Gemini विज़न OCR करता है।">Runs zero-latency local inference on Chrome Gemini Nano (even offline) and escalates multimodal vision OCR to Cloud Gemini.</p>
+          </div>
+          <div class="bracket-box stack-logo-box" aria-label="Google Hybrid AI">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <span class="brand-dots large"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+        </div>
+
+        <div class="bracket-box stack-step">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <strong>Step 3 · Firebase App Check &amp; 33+ Indian Dialect Engine</strong>
+          <p data-en="Protects API endpoints with Firebase App Check while delivering guidance across 22 scheduled languages &amp; 10 regional dialects." data-hi="Firebase App Check से सुरक्षित रहकर 22 अनुसूचित भाषाओं व 10 क्षेत्रीय बोलियों में स्पष्ट सलाह देता है।">Protects API endpoints with Firebase App Check while delivering guidance across 22 scheduled languages &amp; 10 regional dialects.</p>
+        </div>
+
+        <div class="service-pills-row notranslate" translate="no">
+          <span class="service-chip">Gemini Nano</span>
+          <span class="service-chip">Gemini Flash</span>
+          <span class="service-chip">AI Logic SDK</span>
+          <span class="service-chip">App Check</span>
+          <span class="service-chip">Prompt API</span>
+          <span class="service-chip">Hosting</span>
+        </div>
+
+        <div class="bracket-box stack-step">
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <strong>Step 4 · 1930 Rapid Action &amp; Formal English Dispatch</strong>
+          <p data-en="Generates a structured English evidence summary ready for 1930 helpline and cybercrime.gov.in." data-hi="1930 हेल्पलाइन और cybercrime.gov.in के लिए तुरंत अंग्रेज़ी में सबूत और शिकायत ड्राफ्ट तैयार करता है।">Generates a structured English evidence summary ready for 1930 helpline and cybercrime.gov.in.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- 4 Specialized Modules + Dark Preview Panel -->
+    <section class="modules-section container">
+      <div class="section-head-split">
+        <div>
+          <p class="eyebrow">04 &nbsp;·&nbsp; <span data-en="DEFENSE MODULES" data-hi="सुरक्षा मॉड्यूल">DEFENSE MODULES</span></p>
+          <h2 data-en="One platform. Four layers of protection." data-hi="एक प्लेटफ़ॉर्म। सुरक्षा की चार परतें।">One platform. Four layers of protection.</h2>
+        </div>
+        <p class="head-desc" data-en="Click any module below to inspect how Kavach 1930 protects everyday digital transactions across India." data-hi="नीचे किसी भी मॉड्यूल पर क्लिक करके देखें कि Kavach 1930 रोज़मर्रा के डिजिटल लेनदेन को कैसे सुरक्षित रखता है।">
+          Click any module below to inspect how Kavach 1930 protects everyday digital transactions across India.
+        </p>
+      </div>
+
+      <div class="modules-grid">
+        <div class="modules-list">
+          <button class="bracket-box module-item active" data-module="forensics" type="button">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <span class="mono-tag notranslate" translate="no">ON-DEVICE GEMINI NANO</span>
+            <h3>Offline Link &amp; SMS Inspector</h3>
+            <p data-en="Runs directly inside Chrome via Prompt API—flagging lookalike bank domains and malicious .apk traps even with zero mobile data." data-hi="सीधे Chrome के अंदर Prompt API पर चलता है—बिना इंटरनेट के भी नकली बैंक डोमेन और खतरनाक .apk फ़ाइलों की सटीक पहचान।">Runs directly inside Chrome via Prompt API—flagging lookalike bank domains and malicious .apk traps even with zero mobile data.</p>
+          </button>
+
+          <button class="bracket-box module-item" data-module="ocr" type="button">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <span class="mono-tag notranslate" translate="no">CLOUD GEMINI MULTIMODAL</span>
+            <h3>Screenshot Vision OCR</h3>
+            <p data-en="Reads text and context inside suspicious WhatsApp chats, fake courier receipts, and QR payment requests." data-hi="संदिग्ध WhatsApp चैट, नकली कूरियर रसीद और QR पेमेंट स्क्रीनशॉट के अंदर छिपे धोखे की विज़न जांच।">Reads text and context inside suspicious WhatsApp chats, fake courier receipts, and QR payment requests.</p>
+          </button>
+
+          <button class="bracket-box module-item" data-module="ledger" type="button">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <span class="mono-tag notranslate" translate="no">FIREBASE APP CHECK</span>
+            <h3>Zero-Storage Privacy Guard</h3>
+            <p data-en="Processes sensitive messages on-device first with App Check attestation—never storing personal screenshots or bank details." data-hi="संवेदनशील मैसेज पहले डिवाइस पर प्रोसेस होते हैं—आपके स्क्रीनशॉट या बैंक विवरण कहीं स्टोर नहीं होते।">Processes sensitive messages on-device first with App Check attestation—never storing personal screenshots or bank details.</p>
+          </button>
+
+          <button class="bracket-box module-item" data-module="dispatch" type="button">
+            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+            <span class="mono-tag notranslate" translate="no">1930 RAPID RESPONSE</span>
+            <h3>Cyber Evidence Drafter</h3>
+            <p data-en="Formats timestamps, extracted URLs, and English forensic indicators for fast filing on cybercrime.gov.in." data-hi="cybercrime.gov.in पर तेज़ शिकायत के लिए समय, लिंक और प्रमाण का तैयार अंग्रेज़ी ड्राफ्ट।">Formats timestamps, extracted URLs, and English forensic indicators for fast filing on cybercrime.gov.in.</p>
+          </button>
+        </div>
+
+        <div class="module-preview-pane notranslate" translate="no" id="modulePreview">
+          <span class="mono-tag light">LIVE MODULE INSPECTOR · FIREBASE AI LOGIC</span>
+          <h3 id="previewTitle">On-Device Gemini Nano Forensics</h3>
+          <pre id="previewCode">{
+  "target": "http://sbi-kyc-update-alert24.in",
+  "inference_mode": "ON_DEVICE (Chrome Gemini Nano)",
+  "offline_capable": true,
+  "risk_level": "HIGH (96/100)",
+  "recommended_action": "Do not open link or share OTP. Report to 1930."
+}</pre>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider" />
+
+    <!-- FAQ Accordion Section (7 Strategic Citizen Q&A) -->
+    <section class="faq-section container">
+      <div class="section-head-split">
+        <div>
+          <p class="eyebrow">05 &nbsp;·&nbsp; FAQ</p>
+          <h2 data-en="Questions before you click." data-hi="जांच से पहले, हर ज़रूरी सवाल का जवाब।">Questions before you click.</h2>
+        </div>
+        <p class="head-desc" data-en="Clear answers on how Kavach 1930 protects your privacy, works offline, and keeps everyday transactions safe." data-hi="Kavach 1930 आपकी गोपनीयता, ऑफ़लाइन सुरक्षा और रोज़मर्रा के डिजिटल लेनदेन को कैसे सुरक्षित रखता है—यहाँ जानें।">
+          Clear answers on how Kavach 1930 protects your privacy, works offline, and keeps everyday transactions safe.
+        </p>
+      </div>
+
+      <div class="faq-list">
+        <!-- Q1 -->
+        <details class="faq-item">
+          <summary data-en="How is Kavach 1930 different from standard caller-ID apps and built-in SMS spam filters?" data-hi="सामान्य कॉलर-आईडी ऐप्स और फ़ोन के इन-बिल्ट SMS फ़िल्टर भी तो स्पैम बताते हैं—फिर Kavach 1930 उनसे अलग और ज़्यादा भरोसेमंद कैसे है?">How is Kavach 1930 different from standard caller-ID apps and built-in SMS spam filters? <span>+</span></summary>
+          <p data-en="Conventional spam filters rely mostly on static caller blacklists or fixed keyword rules—so they miss brand-new numbers, zero-day lookalike domains, and disguised phrasing. Kavach 1930 uses Hybrid Gemini AI to understand the actual intent, social-engineering pressure, and hidden links inside any message or screenshot, even offline." data-hi="सामान्य स्पैम फ़िल्टर केवल पुराने ब्लैकलिस्ट किए गए नंबरों या निश्चित कीवर्ड्स पर निर्भर रहते हैं—इसलिए जब कोई ठग नए नंबर या बदली हुई भाषा में मैसेज भेजता है, तो वे चूक जाते हैं। इसके उलट, Kavach 1930 का Hybrid Gemini AI हर मैसेज और स्क्रीनशॉट के वास्तविक संदर्भ (Intent &amp; Context) को समझता है, चाहे इंटरनेट बंद ही क्यों न हो।">
+            Conventional spam filters rely mostly on static caller blacklists or fixed keyword rules—so they miss brand-new numbers, zero-day lookalike domains, and disguised phrasing. Kavach 1930 uses Hybrid Gemini AI to understand the actual intent, social-engineering pressure, and hidden links inside any message or screenshot, even offline.
+          </p>
+        </details>
+
+        <!-- Q2 -->
+        <details class="faq-item">
+          <summary data-en="Why should citizens trust this platform—and does a 'LOW RISK' verdict guarantee 100% safety?" data-hi="एक आम नागरिक को किसी अनजान लिंक या स्क्रीनशॉट की जाँच के लिए इसी प्लेटफ़ॉर्म पर भरोसा क्यों करना चाहिए—और क्या 'LOW RISK' का मतलब 100% सुरक्षा है?">Why should citizens trust this platform—and does a 'LOW RISK' verdict guarantee 100% safety? <span>+</span></summary>
+          <p data-en="Kavach 1930 is built on on-device privacy, zero-data-hoarding, and linguistic inclusivity across 33+ Indian languages—requiring zero access to your contacts or call logs while generating ready-to-file 1930 evidence drafts. At the same time, transparency is central to our design: any AI 'LOW RISK' verdict serves as a rapid first-line defense rather than a 100% absolute guarantee, so citizens should always verify financial or KYC requests independently through their bank's or government's official portal." data-hi="नागरिकों को इस प्लेटफ़ॉर्म पर भरोसा करना चाहिए क्योंकि यह ऑन-डिवाइस प्राइवेसी, ज़िरो-डेटा-होर्डिंग और 33+ भारतीय भाषाओं व बोलियों के सिद्धांत पर बना है—आपको न तो कोई ऐप डाउनलोड करना है, न अपनी कॉन्टैक्ट लिस्ट का एक्सेस देना है, और यह 1930 हेल्पलाइन के लिए तुरंत सबूत ड्राफ्ट भी तैयार करता है। साथ ही, डिजिटल सुरक्षा में पारदर्शिता हमारी प्राथमिकता है: किसी भी AI सिस्टम का 'LOW RISK' संकेत एक त्वरित प्रारंभिक सुरक्षा जांच (first-line defense) है, न कि 100% पूर्ण गारंटी—इसलिए किसी भी वित्तीय लेनदेन या संवेदनशील जानकारी साझा करने से पहले नागरिकों को हमेशा संबंधित बैंक या सरकारी संस्था के आधिकारिक पोर्टल से स्वयं पुष्टि अवश्य करनी चाहिए।">
+            Kavach 1930 is built on on-device privacy, zero-data-hoarding, and linguistic inclusivity across 33+ Indian languages—requiring zero access to your contacts or call logs while generating ready-to-file 1930 evidence drafts. At the same time, transparency is central to our design: any AI 'LOW RISK' verdict serves as a rapid first-line defense rather than a 100% absolute guarantee, so citizens should always verify financial or KYC requests independently through their bank's or government's official portal.
+          </p>
+        </details>
+
+        <!-- Q3 -->
+        <details class="faq-item">
+          <summary data-en="Why do text-based filters fail on WhatsApp or UPI screenshots, and how does Kavach 1930 solve it?" data-hi="जब ठग WhatsApp चैट या पेमेंट ऐप के स्क्रीनशॉट भेजते हैं, तो पारंपरिक टेक्स्ट-आधारित सुरक्षा क्यों विफल हो जाती है और Kavach 1930 इसे कैसे हल करता है?">Why do text-based filters fail on WhatsApp or UPI screenshots, and how does Kavach 1930 solve it? <span>+</span></summary>
+          <p data-en="Traditional SMS filters only inspect plain text—they cannot read fake courier slips, forged CBI/TRAI notices, or deceptive 'UPI Collect Request' screenshots shared on WhatsApp. Kavach 1930's Cloud Gemini Multimodal Vision engine directly reads text, amounts, and hidden payment traps inside uploaded images and warns citizens before they enter their UPI PIN." data-hi="पारंपरिक SMS फ़िल्टर सिर्फ़ सादा टेक्स्ट पढ़ सकते हैं—वे WhatsApp पर भेजी गई फ़र्ज़ी कूरियर रसीद, नकली सरकारी नोटिस या 'UPI Collect Request' के स्क्रीनशॉट के अंदर छिपे धोखे को नहीं देख पाते। Kavach 1930 का Cloud Gemini मल्टीमॉडल विज़न इंजन सीधे स्क्रीनशॉट के भीतर लिखे शब्दों, राशि और छुपी हुई शर्तों को पढ़कर बताता है कि UPI पिन डालने पर पैसे कटेंगे या मिलेंगे।">
+            Traditional SMS filters only inspect plain text—they cannot read fake courier slips, forged CBI/TRAI notices, or deceptive 'UPI Collect Request' screenshots shared on WhatsApp. Kavach 1930's Cloud Gemini Multimodal Vision engine directly reads text, amounts, and hidden payment traps inside uploaded images and warns citizens before they enter their UPI PIN.
+          </p>
+        </details>
+
+        <!-- Q4 -->
+        <details class="faq-item">
+          <summary data-en="Does Kavach 1930 work without internet, and are my personal messages saved?" data-hi="क्या Kavach 1930 बिना इंटरनेट भी काम करता है और क्या मेरे निजी मैसेज सेव रहते हैं?">Does Kavach 1930 work without internet, and are my personal messages saved? <span>+</span></summary>
+          <p data-en="Yes. Using Chrome's Built-in AI (Gemini Nano), text and link verification runs 100% locally on your device—meaning your sensitive SMS never leaves your browser when analyzed on-device, and works even in zero-connectivity zones." data-hi="हाँ। Chrome के इन-बिल्ट AI (Gemini Nano) की मदद से मैसेज और लिंक की जांच 100% आपके डिवाइस पर लोकल होती है—यानी आपका संवेदनशील SMS ब्राउज़र से बाहर नहीं जाता और बिना इंटरनेट के भी सुरक्षित जांच संभव है।">
+            Yes. Using Chrome's Built-in AI (Gemini Nano), text and link verification runs 100% locally on your device—meaning your sensitive SMS never leaves your browser when analyzed on-device, and works even in zero-connectivity zones.
+          </p>
+        </details>
+
+        <!-- Q5 -->
+        <details class="faq-item">
+          <summary data-en="Can Kavach 1930 understand regional dialects like Bhojpuri, Awadhi, Kumaoni, or Garhwali?" data-hi="क्या यह मेरी क्षेत्रीय बोली (जैसे भोजपुरी, अवधी, कुमाऊँनी, गढ़वाली या तमिल/बांग्ला) में भी सही जांच और सलाह दे सकता है?">Can Kavach 1930 understand regional dialects like Bhojpuri, Awadhi, Kumaoni, or Garhwali? <span>+</span></summary>
+          <p data-en="Yes. Unlike rigid dictionary translators that cover only a handful of languages, Kavach 1930's Gemini foundation models understand cross-lingual Indian scripts and regional dialects—delivering clear safety guidance in 22 scheduled Indian languages plus 10 regional dialects, while keeping the 1930 legal draft in formal English for police portals." data-hi="हाँ। सीमित शब्दकोश वाले पुराने ट्रांसलेटरों के विपरीत, Kavach 1930 का Gemini AI मॉडल 22 अनुसूचित भारतीय भाषाओं के साथ-साथ भोजपुरी, अवधी, कुमाऊँनी, गढ़वाली, राजस्थानी और हरियाणवी जैसी 10 प्रमुख क्षेत्रीय बोलियों में सरल चेतावनी देता है—जबकि 1930 कानूनी शिकायत ड्राफ्ट को हमेशा औपचारिक अंग्रेज़ी में तैयार रखता है।">
+            Yes. Unlike rigid dictionary translators that cover only a handful of languages, Kavach 1930's Gemini foundation models understand cross-lingual Indian scripts and regional dialects—delivering clear safety guidance in 22 scheduled Indian languages plus 10 regional dialects, while keeping the 1930 legal draft in formal English for police portals.
+          </p>
+        </details>
+
+        <!-- Q6 -->
+        <details class="faq-item">
+          <summary data-en="What is the 'Golden Hour' after an online financial fraud, and how does the 1930 draft help?" data-hi="ऑनलाइन ठगी होने के बाद 'गोल्डन ऑवर' क्या होता है और 1930 शिकायत ड्राफ्ट कैसे मदद करता है?">What is the 'Golden Hour' after an online financial fraud, and how does the 1930 draft help? <span>+</span></summary>
+          <p data-en="The first 1 to 2 hours after an unauthorized money transfer are critical. Calling 1930 immediately allows banks and I4C to freeze the fraudster's account before funds are withdrawn. Kavach 1930's one-click English Evidence Draft organizes timestamps, extracted URLs, and risk indicators so you can report without panic." data-hi="पैसे कटने के बाद के पहले 1 से 2 घंटे सबसे महत्वपूर्ण होते हैं। तुरंत 1930 पर कॉल करने से बैंक और I4C ठग के खाते को फ्रीज़ कर सकते हैं। Kavach 1930 का वन-क्लिक अंग्रेज़ी सबूत ड्राफ्ट समय, लिंक और जोखिम संकेतों को व्यवस्थित कर देता है ताकि आप बिना घबराए तुरंत रिपोर्ट दर्ज कर सकें।">
+            The first 1 to 2 hours after an unauthorized money transfer are critical. Calling 1930 immediately allows banks and I4C to freeze the fraudster's account before funds are withdrawn. Kavach 1930's one-click English Evidence Draft organizes timestamps, extracted URLs, and risk indicators so you can report without panic.
+          </p>
+        </details>
+
+        <!-- Q7 -->
+        <details class="faq-item">
+          <summary data-en="Which Google AI &amp; Firebase technologies power this application?" data-hi="इस एप्लिकेशन में कौन-सी Google AI और Firebase टेक्नोलॉजीज़ इस्तेमाल हुई हैं?">Which Google AI &amp; Firebase technologies power this application? <span>+</span></summary>
+          <p data-en="Kavach 1930 is powered by Firebase AI Logic SDK combining Chrome Built-in AI (Gemini Nano for on-device offline inference) with Cloud Gemini (gemini-2.5-flash for multimodal screenshot OCR and 33+ Indian languages), secured by Firebase App Check and deployed on Firebase Hosting." data-hi="Kavach 1930 में Firebase AI Logic SDK का उपयोग किया गया है जो Chrome Built-in AI (ऑफ़लाइन ऑन-डिवाइस जांच के लिए Gemini Nano) और Cloud Gemini (मल्टीमॉडल स्क्रीनशॉट OCR व 33+ भाषाओं के लिए gemini-2.5-flash) को जोड़ता है, तथा Firebase App Check से सुरक्षित है।">
+            Kavach 1930 is powered by Firebase AI Logic SDK combining Chrome Built-in AI (Gemini Nano for on-device offline inference) with Cloud Gemini (gemini-2.5-flash for multimodal screenshot OCR and 33+ Indian languages), secured by Firebase App Check and deployed on Firebase Hosting.
+          </p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark CTA Banner + Grid Footer -->
+  <section class="cta-banner">
+    <h2 data-en="Verify before you trust." data-hi="भरोसा करने से पहले, जांच करें।">Verify before you trust.</h2>
+    <p data-en="Built for India’s digital citizens with Hybrid On-Device &amp; Cloud Gemini AI." data-hi="भारत के डिजिटल नागरिकों की सुरक्षा के लिए ऑन-डिवाइस और क्लाउड Gemini AI पर निर्मित।">Built for India’s digital citizens with Hybrid On-Device &amp; Cloud Gemini AI.</p>
+    <div class="cta-buttons">
+      <a href="#scanner" class="btn-light-pill" data-en="Scan a Message" data-hi="मैसेज जांचें">Scan a Message</a>
+      <a href="https://cybercrime.gov.in" target="_blank" rel="noopener" class="btn-dark-outline" data-en="National Cyber Portal" data-hi="राष्ट्रीय साइबर पोर्टल">National Cyber Portal</a>
+    </div>
+  </section>
+
+  <footer class="site-footer container">
+    <div class="footer-grid">
+      <div class="bracket-box footer-col">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <span class="mono-tag">PLATFORM</span>
+        <strong class="notranslate" translate="no">Kavach 1930 Hybrid AI</strong>
+      </div>
+      <div class="bracket-box footer-col">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <span class="mono-tag">HELPLINE</span>
+        <a href="tel:1930">Dial 1930</a>
+        <a href="https://cybercrime.gov.in" target="_blank" rel="noopener" class="notranslate" translate="no">cybercrime.gov.in</a>
+      </div>
+      <div class="bracket-box footer-col">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <span class="mono-tag">HYBRID AI STACK</span>
+        <span class="notranslate" translate="no">Gemini Nano · Flash</span>
+        <span class="notranslate" translate="no">Firebase AI Logic</span>
+      </div>
+      <div class="bracket-box footer-col status-col">
+        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        <span id="footerHybridStatus" class="status-badge notranslate" translate="no">● HYBRID ENGINE READY</span>
+        <small class="notranslate" translate="no">PRIVACY-FIRST · BUILT FOR DIGITAL BHARAT</small>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 1930 Legal Evidence Draft Modal (Matches Editorial Bracket Aesthetic) -->
+  <div id="evidenceModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="evidenceModalTitle">
+    <div class="bracket-box modal-card">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag">I4C NATIONAL CYBERCRIME PORTAL · OFFICIAL DISPATCH</span>
+          <h3 id="evidenceModalTitle">1930 Legal Evidence Draft (English)</h3>
+        </div>
+        <div class="modal-top-actions">
+          <button id="modalCopyBtn" class="btn-primary-dark" type="button">Copy Draft</button>
+          <button id="modalCloseBtn" class="btn-outline" type="button" aria-label="Close modal">✕</button>
+        </div>
+      </div>
+
+      <textarea id="evidenceDraftText" class="evidence-textarea" rows="11" readonly></textarea>
+      <p class="mono-meta" style="margin-top: 10px;">
+        READY FOR SUBMISSION AT CYBERCRIME.GOV.IN OR HELPLINE 1930
+      </p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script type="module" src="app.js"></script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
